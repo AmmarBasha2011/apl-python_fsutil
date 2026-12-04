@@ -1,0 +1,20 @@
+{
+  "name": "python_fsutil",
+  "package": "python-fsutil",
+  "version": "1.0.0",
+  "title": "مكتبة python_fsutil — مكتبة fsutil للغة APL للغة APL",
+  "description": "مكتبة fsutil للغة APL. كلمات عربية للغة APL تلف حزمة fsutil.",
+  "entry": "python_fsutil_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "python-fsutil"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "python_fsutil"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-python_fsutil"
+}
